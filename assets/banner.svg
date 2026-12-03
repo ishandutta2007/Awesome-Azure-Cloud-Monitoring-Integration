@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a1628"/>
+      <stop offset="50%" stop-color="#0f2744"/>
+      <stop offset="100%" stop-color="#091220"/>
+    </linearGradient>
+    <linearGradient id="azureGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0078D4"/>
+      <stop offset="50%" stop-color="#00BCF2"/>
+      <stop offset="100%" stop-color="#50E6FF"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00BCF2" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#00BCF2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0078D4" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0078D4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e3a5f" stroke-width="0.6" stroke-opacity="0.4"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="14" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="14" fill="url(#grid)"/>
+
+  <!-- Animated Background Orbs -->
+  <circle cx="220" cy="110" r="160" fill="url(#glow1)">
+    <animate attributeName="cx" values="220;280;220" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="110;140;110" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="960" cy="210" r="180" fill="url(#glow2)">
+    <animate attributeName="cx" values="960;900;960" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="210;170;210" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Telemetry Waveforms (Background) -->
+  <path d="M 0 265 Q 150 230, 300 260 T 600 250 T 900 265 T 1200 245" fill="none" stroke="#00BCF2" stroke-width="2" stroke-opacity="0.35">
+    <animate attributeName="d"
+      values="M 0 265 Q 150 230, 300 260 T 600 250 T 900 265 T 1200 245;
+              M 0 255 Q 150 280, 300 245 T 600 265 T 900 245 T 1200 260;
+              M 0 265 Q 150 230, 300 260 T 600 250 T 900 265 T 1200 245"
+      dur="6s" repeatCount="indefinite"/>
+  </path>
+  <path d="M 0 280 Q 180 255, 360 278 T 720 268 T 1080 282 T 1200 272" fill="none" stroke="#50E6FF" stroke-width="1.2" stroke-opacity="0.25">
+    <animate attributeName="d"
+      values="M 0 280 Q 180 255, 360 278 T 720 268 T 1080 282 T 1200 272;
+              M 0 270 Q 180 295, 360 265 T 720 282 T 1080 265 T 1200 280;
+              M 0 280 Q 180 255, 360 278 T 720 268 T 1080 282 T 1200 272"
+      dur="8s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Animated Pulse Dot -->
+  <circle cx="0" cy="260" r="4" fill="#50E6FF" opacity="0.8">
+    <animate attributeName="cx" values="0;1200" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="265;248;260;252;265;245" dur="5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Foreground Title & Subtitle (Always on top) -->
+  <g transform="translate(600, 118)" text-anchor="middle">
+    <text font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#FFFFFF" letter-spacing="0.5">
+      Awesome Azure Cloud Monitoring
+    </text>
+    <text y="38" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="url(#azureGrad)" letter-spacing="0.3">
+      Open-Source Exporters • OpenTelemetry • Observability • FinOps • Security
+    </text>
+  </g>
+
+  <!-- Foreground Feature Pills -->
+  <g transform="translate(600, 205)" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">
+    <g transform="translate(-310, 0)">
+      <rect x="-70" y="-15" width="140" height="30" rx="15" fill="#0f2d4a" stroke="#00BCF2" stroke-width="1" stroke-opacity="0.6"/>
+      <text y="4" fill="#E0F7FF">Azure Monitor</text>
+    </g>
+    <g transform="translate(-155, 0)">
+      <rect x="-70" y="-15" width="140" height="30" rx="15" fill="#0f2d4a" stroke="#00BCF2" stroke-width="1" stroke-opacity="0.6"/>
+      <text y="4" fill="#E0F7FF">OpenTelemetry</text>
+    </g>
+    <g transform="translate(0, 0)">
+      <rect x="-70" y="-15" width="140" height="30" rx="15" fill="#0f2d4a" stroke="#00BCF2" stroke-width="1" stroke-opacity="0.6"/>
+      <text y="4" fill="#E0F7FF">Grafana &amp; SigNoz</text>
+    </g>
+    <g transform="translate(155, 0)">
+      <rect x="-70" y="-15" width="140" height="30" rx="15" fill="#0f2d4a" stroke="#00BCF2" stroke-width="1" stroke-opacity="0.6"/>
+      <text y="4" fill="#E0F7FF">FinOps &amp; Cost</text>
+    </g>
+    <g transform="translate(310, 0)">
+      <rect x="-70" y="-15" width="140" height="30" rx="15" fill="#0f2d4a" stroke="#00BCF2" stroke-width="1" stroke-opacity="0.6"/>
+      <text y="4" fill="#E0F7FF">Security &amp; CSPM</text>
+    </g>
+  </g>
+</svg>
