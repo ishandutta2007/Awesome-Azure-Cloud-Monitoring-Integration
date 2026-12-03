@@ -134,18 +134,16 @@ A curated list of the best open-source Azure cloud monitoring integration softwa
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global cloud monitoring and observability market is estimated at **$4.3B–$4.8B in 2026** for core cloud monitoring (and **$11.7B–$13.4B** for broader observability platforms), growing at ~19–22% CAGR. The sector exhibits a **dual structure—concentrated at the top** among hyperscalers (Microsoft Azure, AWS, GCP) and major full-stack platforms (Datadog, Dynatrace, Cisco/Splunk), yet **moderately fragmented** across the broader ecosystem due to OpenTelemetry adoption and specialized point solutions.
 
-* [Datadog Azure Integration](https://datadoghq.com) - Turnkey cloud observability integration ingesting metrics, logs, App Service/Functions traces, and Cloud Cost Management across 50+ Azure services with Watchdog AI.
-
-* [Azure Monitor & Application Insights](https://microsoft.com) - Native Microsoft Azure full-stack observability service collecting metrics, KQL logs, distributed traces, Container Insights, VM Insights, and smart anomaly alerts.
-
-* [New Relic Azure Integration](https://newrelic.com) - Cloud observability integration syncing Azure Monitor metrics, Event Hub logs, AKS telemetry, and New Relic AI root-cause diagnostics in real time.
-
-* [Dynatrace Azure Monitoring](https://dynatrace.com) - AI-powered Azure observability platform combining OneAgent instrumentation, Azure Monitor API integration, Smartscape topology, and Davis AI diagnostics.
-
-* [Grafana Cloud Azure Observability](https://grafana.comsolutions/azure/) - Managed observability solution featuring turnkey Azure dashboards, Managed Prometheus for AKS, KQL log querying, and Grafana Assistant AI.
-
-* [Splunk Observability Cloud & Splunk Add-on for Microsoft Cloud Services](https://splunk.com) - Enterprise monitoring and security analytics suite ingesting Azure Monitor metrics, Event Hubs, Entra ID logs, and Activity Logs at scale.
-
-* [Sumo Logic Azure Observability](https://sumologic.com) - Cloud-native log management and observability solution delivering pre-built apps and dashboards for AKS, Azure App Service, Azure SQL, and Entra ID.
+| Platform | Description | Starting Tier Pricing | Free Tier / Trial Limits | Company Size (Valuation / Market Cap) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Azure Monitor & Application Insights](https://microsoft.com) | Native Microsoft Azure full-stack observability service collecting metrics, KQL logs, distributed traces, Container Insights, VM Insights, and smart anomaly alerts. | **$2.30/GB** ingested (Pay-As-You-Go Analytics Logs) | **5 GB/month** free log ingestion per workspace + **90 days** free retention for App Insights telemetry | **~$3T+** Market Cap (Microsoft) |
+| [Datadog Azure Integration](https://datadoghq.com) | Turnkey cloud observability integration ingesting metrics, logs, App Service/Functions traces, and Cloud Cost Management across 50+ Azure services with Watchdog AI. | **$15/host/month** (Infrastructure Pro, billed annually); APM Pro starts at **$31/host/month** | **Free Forever:** Up to **5 hosts** (1-day metric retention); plus **14-day free trial** for full platform | **~$57B–$67B** Market Cap (NASDAQ: DDOG) |
+| [Splunk Observability Cloud & Splunk Add-on for Microsoft Cloud Services](https://splunk.com) | Enterprise monitoring and security analytics suite ingesting Azure Monitor metrics, Event Hubs, Entra ID logs, and Activity Logs at scale. | **$15/host/month** (Infrastructure Monitoring, billed annually); App & Infra starts at **$60/host/month** | **Free Edition:** Up to **15 hosts** with core infrastructure metrics and traces | **~$28B** Acquisition Valuation (acquired by Cisco) |
+| [Dynatrace Azure Monitoring](https://dynatrace.com) | AI-powered Azure observability platform combining OneAgent instrumentation, Azure Monitor API integration, Smartscape topology, and Davis AI diagnostics. | **$7/host/month** (Foundation & Discovery, $0.01/host-hr); Infrastructure starts at **$29/host/month** | **15-day free trial** (no permanent free tier; time-bound full-platform evaluation) | **~$12.5B–$14.2B** Market Cap (NYSE: DT) |
+| [New Relic Azure Integration](https://newrelic.com) | Cloud observability integration syncing Azure Monitor metrics, Event Hub logs, AKS telemetry, and New Relic AI root-cause diagnostics in real time. | **$0.40/GB** ingested beyond free tier (Original Data); Core users ~$49/user/month | **Free Forever:** **100 GB/month** data ingest, **1 Full Platform user**, unlimited Basic users, 8-day retention | **~$6.5B** Valuation (~$1B ARR, private) |
+| [Grafana Cloud Azure Observability](https://grafana.comsolutions/azure/) | Managed observability solution featuring turnkey Azure dashboards, Managed Prometheus for AKS, KQL log querying, and Grafana Assistant AI. | **$19/month** + usage (Pro tier; 13-month metrics & 30-day log/trace retention) | **Free Forever:** **10,000** active metric series, **50 GB/month** logs, **50 GB/month** traces/profiles, 14-day retention | **~$6B** Valuation (~$400M+ ARR, private) |
+| [Sumo Logic Azure Observability](https://sumologic.com) | Cloud-native log management and observability solution delivering pre-built apps and dashboards for AKS, Azure App Service, Azure SQL, and Entra ID. | **~$3.14/TB scanned** (Cloud Flex baseline) or Essentials credit tiers (self-serve up to $25k) | **30-day free trial** (no credit card; typically capped at ~1 GB/day ingest and 7–30 day retention) | **~$1.7B** Acquisition Valuation (~$242M ARR, private) |
